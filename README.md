@@ -69,3 +69,7 @@ Measured on a 2015 laptop CPU (i5-6200U, no GPU):
 
     cargo test
     dict8 clip.wav    # transcribe a 16 kHz mono WAV file
+
+## License
+
+[MIT](LICENSE)

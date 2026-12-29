@@ -1,0 +1,15 @@
+[package]
+name = "dict8"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+sherpa-onnx = "2.0.4"
+x11rb = { version = "0.14", features = ["randr", "shape", "xkb", "xtest"] }
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
